@@ -19,4 +19,5 @@ This repository contains the C programs I have written while learning programmin
 C
 
 ## Author
-My GitHub username
+hacker153-dm
+
